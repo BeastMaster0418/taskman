@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.Python
+.venv/
+venv/
+env/
+
+.next/
+node_modules/
+npm-debug.log*
+
+.env
+db.sqlite3
+
+docs/issues
