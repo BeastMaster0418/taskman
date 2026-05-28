@@ -1,0 +1,1476 @@
+[
+    {
+        "label": "accounts.models",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "accounts.models",
+        "description": "accounts.models",
+        "detail": "accounts.models",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "connection",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "migrations",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "models",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "connection",
+        "importPath": "django.db",
+        "description": "django.db",
+        "isExtraImport": true,
+        "detail": "django.db",
+        "documentation": {}
+    },
+    {
+        "label": "django.utils.timezone",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "django.utils.timezone",
+        "description": "django.utils.timezone",
+        "detail": "django.utils.timezone",
+        "documentation": {}
+    },
+    {
+        "label": "AppConfig",
+        "importPath": "django.apps",
+        "description": "django.apps",
+        "isExtraImport": true,
+        "detail": "django.apps",
+        "documentation": {}
+    },
+    {
+        "label": "AppConfig",
+        "importPath": "django.apps",
+        "description": "django.apps",
+        "isExtraImport": true,
+        "detail": "django.apps",
+        "documentation": {}
+    },
+    {
+        "label": "AppConfig",
+        "importPath": "django.apps",
+        "description": "django.apps",
+        "isExtraImport": true,
+        "detail": "django.apps",
+        "documentation": {}
+    },
+    {
+        "label": "uuid",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "uuid",
+        "description": "uuid",
+        "detail": "uuid",
+        "documentation": {}
+    },
+    {
+        "label": "AbstractBaseUser",
+        "importPath": "django.contrib.auth.models",
+        "description": "django.contrib.auth.models",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.models",
+        "documentation": {}
+    },
+    {
+        "label": "BaseUserManager",
+        "importPath": "django.contrib.auth.models",
+        "description": "django.contrib.auth.models",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.models",
+        "documentation": {}
+    },
+    {
+        "label": "PermissionsMixin",
+        "importPath": "django.contrib.auth.models",
+        "description": "django.contrib.auth.models",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth.models",
+        "documentation": {}
+    },
+    {
+        "label": "ValidationError",
+        "importPath": "django.core.exceptions",
+        "description": "django.core.exceptions",
+        "isExtraImport": true,
+        "detail": "django.core.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "ValidationError",
+        "importPath": "django.core.exceptions",
+        "description": "django.core.exceptions",
+        "isExtraImport": true,
+        "detail": "django.core.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "ValidationError",
+        "importPath": "django.core.exceptions",
+        "description": "django.core.exceptions",
+        "isExtraImport": true,
+        "detail": "django.core.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "django.utils",
+        "description": "django.utils",
+        "isExtraImport": true,
+        "detail": "django.utils",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "settings",
+        "importPath": "django.conf",
+        "description": "django.conf",
+        "isExtraImport": true,
+        "detail": "django.conf",
+        "documentation": {}
+    },
+    {
+        "label": "cache",
+        "importPath": "django.core.cache",
+        "description": "django.core.cache",
+        "isExtraImport": true,
+        "detail": "django.core.cache",
+        "documentation": {}
+    },
+    {
+        "label": "cache",
+        "importPath": "django.core.cache",
+        "description": "django.core.cache",
+        "isExtraImport": true,
+        "detail": "django.core.cache",
+        "documentation": {}
+    },
+    {
+        "label": "serializers",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "exceptions",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "status",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "serializers",
+        "importPath": "rest_framework",
+        "description": "rest_framework",
+        "isExtraImport": true,
+        "detail": "rest_framework",
+        "documentation": {}
+    },
+    {
+        "label": "get_user_model",
+        "importPath": "django.contrib.auth",
+        "description": "django.contrib.auth",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth",
+        "documentation": {}
+    },
+    {
+        "label": "authenticate",
+        "importPath": "django.contrib.auth",
+        "description": "django.contrib.auth",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth",
+        "documentation": {}
+    },
+    {
+        "label": "login",
+        "importPath": "django.contrib.auth",
+        "description": "django.contrib.auth",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth",
+        "documentation": {}
+    },
+    {
+        "label": "logout",
+        "importPath": "django.contrib.auth",
+        "description": "django.contrib.auth",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth",
+        "documentation": {}
+    },
+    {
+        "label": "get_user_model",
+        "importPath": "django.contrib.auth",
+        "description": "django.contrib.auth",
+        "isExtraImport": true,
+        "detail": "django.contrib.auth",
+        "documentation": {}
+    },
+    {
+        "label": "_get_new_csrf_string",
+        "importPath": "django.middleware.csrf",
+        "description": "django.middleware.csrf",
+        "isExtraImport": true,
+        "detail": "django.middleware.csrf",
+        "documentation": {}
+    },
+    {
+        "label": "get_token",
+        "importPath": "django.middleware.csrf",
+        "description": "django.middleware.csrf",
+        "isExtraImport": true,
+        "detail": "django.middleware.csrf",
+        "documentation": {}
+    },
+    {
+        "label": "Client",
+        "importPath": "django.test",
+        "description": "django.test",
+        "isExtraImport": true,
+        "detail": "django.test",
+        "documentation": {}
+    },
+    {
+        "label": "TestCase",
+        "importPath": "django.test",
+        "description": "django.test",
+        "isExtraImport": true,
+        "detail": "django.test",
+        "documentation": {}
+    },
+    {
+        "label": "override_settings",
+        "importPath": "django.test",
+        "description": "django.test",
+        "isExtraImport": true,
+        "detail": "django.test",
+        "documentation": {}
+    },
+    {
+        "label": "Client",
+        "importPath": "django.test",
+        "description": "django.test",
+        "isExtraImport": true,
+        "detail": "django.test",
+        "documentation": {}
+    },
+    {
+        "label": "SimpleTestCase",
+        "importPath": "django.test",
+        "description": "django.test",
+        "isExtraImport": true,
+        "detail": "django.test",
+        "documentation": {}
+    },
+    {
+        "label": "TestCase",
+        "importPath": "django.test",
+        "description": "django.test",
+        "isExtraImport": true,
+        "detail": "django.test",
+        "documentation": {}
+    },
+    {
+        "label": "override_settings",
+        "importPath": "django.test",
+        "description": "django.test",
+        "isExtraImport": true,
+        "detail": "django.test",
+        "documentation": {}
+    },
+    {
+        "label": "TestCase",
+        "importPath": "django.test",
+        "description": "django.test",
+        "isExtraImport": true,
+        "detail": "django.test",
+        "documentation": {}
+    },
+    {
+        "label": "reverse",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "include",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "path",
+        "importPath": "django.urls",
+        "description": "django.urls",
+        "isExtraImport": true,
+        "detail": "django.urls",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "logging",
+        "description": "logging",
+        "detail": "logging",
+        "documentation": {}
+    },
+    {
+        "label": "HttpResponse",
+        "importPath": "django.http",
+        "description": "django.http",
+        "isExtraImport": true,
+        "detail": "django.http",
+        "documentation": {}
+    },
+    {
+        "label": "JsonResponse",
+        "importPath": "django.http",
+        "description": "django.http",
+        "isExtraImport": true,
+        "detail": "django.http",
+        "documentation": {}
+    },
+    {
+        "label": "JsonResponse",
+        "importPath": "django.http",
+        "description": "django.http",
+        "isExtraImport": true,
+        "detail": "django.http",
+        "documentation": {}
+    },
+    {
+        "label": "Http404",
+        "importPath": "django.http",
+        "description": "django.http",
+        "isExtraImport": true,
+        "detail": "django.http",
+        "documentation": {}
+    },
+    {
+        "label": "JsonResponse",
+        "importPath": "django.http",
+        "description": "django.http",
+        "isExtraImport": true,
+        "detail": "django.http",
+        "documentation": {}
+    },
+    {
+        "label": "csrf_protect",
+        "importPath": "django.views.decorators.csrf",
+        "description": "django.views.decorators.csrf",
+        "isExtraImport": true,
+        "detail": "django.views.decorators.csrf",
+        "documentation": {}
+    },
+    {
+        "label": "ensure_csrf_cookie",
+        "importPath": "django.views.decorators.csrf",
+        "description": "django.views.decorators.csrf",
+        "isExtraImport": true,
+        "detail": "django.views.decorators.csrf",
+        "documentation": {}
+    },
+    {
+        "label": "csrf_protect",
+        "importPath": "django.views.decorators.csrf",
+        "description": "django.views.decorators.csrf",
+        "isExtraImport": true,
+        "detail": "django.views.decorators.csrf",
+        "documentation": {}
+    },
+    {
+        "label": "require_GET",
+        "importPath": "django.views.decorators.http",
+        "description": "django.views.decorators.http",
+        "isExtraImport": true,
+        "detail": "django.views.decorators.http",
+        "documentation": {}
+    },
+    {
+        "label": "require_POST",
+        "importPath": "django.views.decorators.http",
+        "description": "django.views.decorators.http",
+        "isExtraImport": true,
+        "detail": "django.views.decorators.http",
+        "documentation": {}
+    },
+    {
+        "label": "api_view",
+        "importPath": "rest_framework.decorators",
+        "description": "rest_framework.decorators",
+        "isExtraImport": true,
+        "detail": "rest_framework.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "permission_classes",
+        "importPath": "rest_framework.decorators",
+        "description": "rest_framework.decorators",
+        "isExtraImport": true,
+        "detail": "rest_framework.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "api_view",
+        "importPath": "rest_framework.decorators",
+        "description": "rest_framework.decorators",
+        "isExtraImport": true,
+        "detail": "rest_framework.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "permission_classes",
+        "importPath": "rest_framework.decorators",
+        "description": "rest_framework.decorators",
+        "isExtraImport": true,
+        "detail": "rest_framework.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "api_view",
+        "importPath": "rest_framework.decorators",
+        "description": "rest_framework.decorators",
+        "isExtraImport": true,
+        "detail": "rest_framework.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "permission_classes",
+        "importPath": "rest_framework.decorators",
+        "description": "rest_framework.decorators",
+        "isExtraImport": true,
+        "detail": "rest_framework.decorators",
+        "documentation": {}
+    },
+    {
+        "label": "IsAuthenticated",
+        "importPath": "rest_framework.permissions",
+        "description": "rest_framework.permissions",
+        "isExtraImport": true,
+        "detail": "rest_framework.permissions",
+        "documentation": {}
+    },
+    {
+        "label": "AllowAny",
+        "importPath": "rest_framework.permissions",
+        "description": "rest_framework.permissions",
+        "isExtraImport": true,
+        "detail": "rest_framework.permissions",
+        "documentation": {}
+    },
+    {
+        "label": "IsAuthenticated",
+        "importPath": "rest_framework.permissions",
+        "description": "rest_framework.permissions",
+        "isExtraImport": true,
+        "detail": "rest_framework.permissions",
+        "documentation": {}
+    },
+    {
+        "label": "AllowAny",
+        "importPath": "rest_framework.permissions",
+        "description": "rest_framework.permissions",
+        "isExtraImport": true,
+        "detail": "rest_framework.permissions",
+        "documentation": {}
+    },
+    {
+        "label": "Response",
+        "importPath": "rest_framework.response",
+        "description": "rest_framework.response",
+        "isExtraImport": true,
+        "detail": "rest_framework.response",
+        "documentation": {}
+    },
+    {
+        "label": "Response",
+        "importPath": "rest_framework.response",
+        "description": "rest_framework.response",
+        "isExtraImport": true,
+        "detail": "rest_framework.response",
+        "documentation": {}
+    },
+    {
+        "label": "Response",
+        "importPath": "rest_framework.response",
+        "description": "rest_framework.response",
+        "isExtraImport": true,
+        "detail": "rest_framework.response",
+        "documentation": {}
+    },
+    {
+        "label": "Response",
+        "importPath": "rest_framework.response",
+        "description": "rest_framework.response",
+        "isExtraImport": true,
+        "detail": "rest_framework.response",
+        "documentation": {}
+    },
+    {
+        "label": "Mapping",
+        "importPath": "collections.abc",
+        "description": "collections.abc",
+        "isExtraImport": true,
+        "detail": "collections.abc",
+        "documentation": {}
+    },
+    {
+        "label": "Sequence",
+        "importPath": "collections.abc",
+        "description": "collections.abc",
+        "isExtraImport": true,
+        "detail": "collections.abc",
+        "documentation": {}
+    },
+    {
+        "label": "exception_handler",
+        "importPath": "rest_framework.views",
+        "description": "rest_framework.views",
+        "isExtraImport": true,
+        "detail": "rest_framework.views",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "JSONRenderer",
+        "importPath": "rest_framework.renderers",
+        "description": "rest_framework.renderers",
+        "isExtraImport": true,
+        "detail": "rest_framework.renderers",
+        "documentation": {}
+    },
+    {
+        "label": "PermissionDenied",
+        "importPath": "rest_framework.exceptions",
+        "description": "rest_framework.exceptions",
+        "isExtraImport": true,
+        "detail": "rest_framework.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "dj_database_url",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "dj_database_url",
+        "description": "dj_database_url",
+        "detail": "dj_database_url",
+        "documentation": {}
+    },
+    {
+        "label": "get_wsgi_application",
+        "importPath": "django.core.wsgi",
+        "description": "django.core.wsgi",
+        "isExtraImport": true,
+        "detail": "django.core.wsgi",
+        "documentation": {}
+    },
+    {
+        "label": "django.core.validators",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "django.core.validators",
+        "description": "django.core.validators",
+        "detail": "django.core.validators",
+        "documentation": {}
+    },
+    {
+        "label": "MaxLengthValidator",
+        "importPath": "django.core.validators",
+        "description": "django.core.validators",
+        "isExtraImport": true,
+        "detail": "django.core.validators",
+        "documentation": {}
+    },
+    {
+        "label": "django.db.models.deletion",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "django.db.models.deletion",
+        "description": "django.db.models.deletion",
+        "detail": "django.db.models.deletion",
+        "documentation": {}
+    },
+    {
+        "label": "tasks.models",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "tasks.models",
+        "description": "tasks.models",
+        "detail": "tasks.models",
+        "documentation": {}
+    },
+    {
+        "label": "date",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "backend.accounts.migrations.0001_initial",
+        "description": "backend.accounts.migrations.0001_initial",
+        "peekOfCode": "class Migration(migrations.Migration):\n    initial = True\n    dependencies = [\n        (\"auth\", \"0012_alter_user_first_name_max_length\"),\n    ]\n    operations = [\n        migrations.CreateModel(\n            name=\"User\",\n            fields=[\n                (\"password\", models.CharField(db_column=\"password_hash\", max_length=128, verbose_name=\"password\")),",
+        "detail": "backend.accounts.migrations.0001_initial",
+        "documentation": {}
+    },
+    {
+        "label": "AccountsConfig",
+        "kind": 6,
+        "importPath": "backend.accounts.apps",
+        "description": "backend.accounts.apps",
+        "peekOfCode": "class AccountsConfig(AppConfig):\n    default_auto_field = \"django.db.models.BigAutoField\"\n    name = \"accounts\"",
+        "detail": "backend.accounts.apps",
+        "documentation": {}
+    },
+    {
+        "label": "UserManager",
+        "kind": 6,
+        "importPath": "backend.accounts.models",
+        "description": "backend.accounts.models",
+        "peekOfCode": "class UserManager(BaseUserManager):\n    use_in_migrations = True\n    def create_user(self, email, password=None, **extra_fields):\n        if not email:\n            raise ValueError(\"email is required\")\n        user = self.model(email=self.normalize_email(email), **extra_fields)\n        user.set_password(password)\n        user.full_clean()\n        user.save(using=self._db)\n        return user",
+        "detail": "backend.accounts.models",
+        "documentation": {}
+    },
+    {
+        "label": "User",
+        "kind": 6,
+        "importPath": "backend.accounts.models",
+        "description": "backend.accounts.models",
+        "peekOfCode": "class User(AbstractBaseUser, PermissionsMixin):\n    id = models.CharField(primary_key=True, max_length=40, default=generate_user_id, editable=False)\n    email = models.EmailField(unique=True, max_length=254)\n    password = models.CharField(\"password\", max_length=128, db_column=\"password_hash\")\n    display_name = models.CharField(max_length=150)\n    is_active = models.BooleanField(default=True)\n    is_staff = models.BooleanField(default=False)\n    created_at = models.DateTimeField(default=timezone.now, editable=False)\n    updated_at = models.DateTimeField(auto_now=True)\n    objects = UserManager()",
+        "detail": "backend.accounts.models",
+        "documentation": {}
+    },
+    {
+        "label": "generate_user_id",
+        "kind": 2,
+        "importPath": "backend.accounts.models",
+        "description": "backend.accounts.models",
+        "peekOfCode": "def generate_user_id():\n    return f\"usr_{uuid.uuid4().hex}\"\nclass UserManager(BaseUserManager):\n    use_in_migrations = True\n    def create_user(self, email, password=None, **extra_fields):\n        if not email:\n            raise ValueError(\"email is required\")\n        user = self.model(email=self.normalize_email(email), **extra_fields)\n        user.set_password(password)\n        user.full_clean()",
+        "detail": "backend.accounts.models",
+        "documentation": {}
+    },
+    {
+        "label": "check_login_rate_limit",
+        "kind": 2,
+        "importPath": "backend.accounts.rate_limit",
+        "description": "backend.accounts.rate_limit",
+        "peekOfCode": "def check_login_rate_limit(request, email):\n    limit = settings.LOGIN_RATE_LIMIT_ATTEMPTS\n    window_seconds = settings.LOGIN_RATE_LIMIT_WINDOW_SECONDS\n    key = _login_rate_limit_key(request, email)\n    attempts = cache.get(key, 0)\n    if attempts >= limit:\n        return False\n    cache.set(key, attempts + 1, window_seconds)\n    return True\ndef clear_login_rate_limit(request, email):",
+        "detail": "backend.accounts.rate_limit",
+        "documentation": {}
+    },
+    {
+        "label": "clear_login_rate_limit",
+        "kind": 2,
+        "importPath": "backend.accounts.rate_limit",
+        "description": "backend.accounts.rate_limit",
+        "peekOfCode": "def clear_login_rate_limit(request, email):\n    cache.delete(_login_rate_limit_key(request, email))\ndef _login_rate_limit_key(request, email):\n    address = request.META.get(\"HTTP_X_FORWARDED_FOR\", request.META.get(\"REMOTE_ADDR\", \"unknown\"))\n    client_ip = address.split(\",\")[0].strip()\n    normalized_email = (email or \"\").strip().lower()\n    return f\"auth:login:{client_ip}:{normalized_email}\"",
+        "detail": "backend.accounts.rate_limit",
+        "documentation": {}
+    },
+    {
+        "label": "LoginSerializer",
+        "kind": 6,
+        "importPath": "backend.accounts.serializers",
+        "description": "backend.accounts.serializers",
+        "peekOfCode": "class LoginSerializer(serializers.Serializer):\n    email = serializers.EmailField(\n        max_length=254,\n        error_messages={\n            \"blank\": \"メールアドレスを正しく入力してください\",\n            \"invalid\": \"メールアドレスを正しく入力してください\",\n            \"max_length\": \"メールアドレスを正しく入力してください\",\n            \"required\": \"メールアドレスを正しく入力してください\",\n        },\n    )",
+        "detail": "backend.accounts.serializers",
+        "documentation": {}
+    },
+    {
+        "label": "serialize_user",
+        "kind": 2,
+        "importPath": "backend.accounts.serializers",
+        "description": "backend.accounts.serializers",
+        "peekOfCode": "def serialize_user(user):\n    return {\n        \"id\": str(user.id),\n        \"email\": user.email,\n        \"displayName\": user.display_name,\n    }",
+        "detail": "backend.accounts.serializers",
+        "documentation": {}
+    },
+    {
+        "label": "UserModelTests",
+        "kind": 6,
+        "importPath": "backend.accounts.tests",
+        "description": "backend.accounts.tests",
+        "peekOfCode": "class UserModelTests(TestCase):\n    def test_create_user_uses_string_id_and_email_login(self):\n        user = get_user_model().objects.create_user(\n            email=\"user@example.com\",\n            password=\"password123\",\n            display_name=\"山田 太郎\",\n        )\n        self.assertIsInstance(user.id, str)\n        self.assertTrue(user.id.startswith(\"usr_\"))\n        self.assertEqual(user.email, \"user@example.com\")",
+        "detail": "backend.accounts.tests",
+        "documentation": {}
+    },
+    {
+        "label": "AuthApiTests",
+        "kind": 6,
+        "importPath": "backend.accounts.tests",
+        "description": "backend.accounts.tests",
+        "peekOfCode": "class AuthApiTests(TestCase):\n    def setUp(self):\n        cache.clear()\n        self.user = get_user_model().objects.create_user(\n            email=\"user@example.com\",\n            password=\"password123\",\n            display_name=\"山田 太郎\",\n        )\n        self.client = Client(enforce_csrf_checks=True)\n    def test_login_success_returns_user_and_sets_session_cookie(self):",
+        "detail": "backend.accounts.tests",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "backend.accounts.urls",
+        "description": "backend.accounts.urls",
+        "peekOfCode": "urlpatterns = [\n    path(\"csrf/\", csrf_view, name=\"auth-csrf\"),\n    path(\"login/\", login_view, name=\"auth-login\"),\n    path(\"logout/\", logout_view, name=\"auth-logout\"),\n    path(\"me/\", me_view, name=\"auth-me\"),\n]",
+        "detail": "backend.accounts.urls",
+        "documentation": {}
+    },
+    {
+        "label": "login_view",
+        "kind": 2,
+        "importPath": "backend.accounts.views",
+        "description": "backend.accounts.views",
+        "peekOfCode": "def login_view(request):\n    payload = _json_payload(request)\n    serializer = LoginSerializer(data=payload)\n    if not serializer.is_valid():\n        return _validation_error(serializer.errors)\n    email = serializer.validated_data[\"email\"]\n    password = serializer.validated_data[\"password\"]\n    if not check_login_rate_limit(request, email):\n        application_logger.warning(\"login rate_limited email=%s\", email)\n        return _error(\"RATE_LIMITED\", \"時間をおいて再度お試しください\", status=429)",
+        "detail": "backend.accounts.views",
+        "documentation": {}
+    },
+    {
+        "label": "logout_view",
+        "kind": 2,
+        "importPath": "backend.accounts.views",
+        "description": "backend.accounts.views",
+        "peekOfCode": "def logout_view(request):\n    if not request.user.is_authenticated:\n        return _error(\"UNAUTHENTICATED\", \"ログインしてください\", status=401)\n    user_id = request.user.id\n    logout(request)\n    application_logger.info(\"logout succeeded user_id=%s\", user_id)\n    return HttpResponse(status=204)\n@api_view([\"GET\"])\n@permission_classes([IsAuthenticated])\ndef me_view(request):",
+        "detail": "backend.accounts.views",
+        "documentation": {}
+    },
+    {
+        "label": "me_view",
+        "kind": 2,
+        "importPath": "backend.accounts.views",
+        "description": "backend.accounts.views",
+        "peekOfCode": "def me_view(request):\n    return Response({\"user\": serialize_user(request.user)})\n@ensure_csrf_cookie\n@require_GET\ndef csrf_view(request):\n    return JsonResponse({\"csrfToken\": get_token(request)})\ndef _json_payload(request):\n    if not request.body:\n        return {}\n    try:",
+        "detail": "backend.accounts.views",
+        "documentation": {}
+    },
+    {
+        "label": "csrf_view",
+        "kind": 2,
+        "importPath": "backend.accounts.views",
+        "description": "backend.accounts.views",
+        "peekOfCode": "def csrf_view(request):\n    return JsonResponse({\"csrfToken\": get_token(request)})\ndef _json_payload(request):\n    if not request.body:\n        return {}\n    try:\n        return json.loads(request.body.decode(\"utf-8\"))\n    except json.JSONDecodeError:\n        return {}\ndef _validation_error(errors):",
+        "detail": "backend.accounts.views",
+        "documentation": {}
+    },
+    {
+        "label": "application_logger",
+        "kind": 5,
+        "importPath": "backend.accounts.views",
+        "description": "backend.accounts.views",
+        "peekOfCode": "application_logger = logging.getLogger(\"api.application\")\n@require_POST\n@csrf_protect\ndef login_view(request):\n    payload = _json_payload(request)\n    serializer = LoginSerializer(data=payload)\n    if not serializer.is_valid():\n        return _validation_error(serializer.errors)\n    email = serializer.validated_data[\"email\"]\n    password = serializer.validated_data[\"password\"]",
+        "detail": "backend.accounts.views",
+        "documentation": {}
+    },
+    {
+        "label": "ApiCommonConfig",
+        "kind": 6,
+        "importPath": "backend.api_common.apps",
+        "description": "backend.api_common.apps",
+        "peekOfCode": "class ApiCommonConfig(AppConfig):\n    default_auto_field = \"django.db.models.BigAutoField\"\n    name = \"api_common\"",
+        "detail": "backend.api_common.apps",
+        "documentation": {}
+    },
+    {
+        "label": "csrf_failure",
+        "kind": 2,
+        "importPath": "backend.api_common.csrf",
+        "description": "backend.api_common.csrf",
+        "peekOfCode": "def csrf_failure(request, reason=\"\"):\n    return JsonResponse(\n        {\n            \"code\": \"CSRF_FAILED\",\n            \"message\": \"再読み込みして再度お試しください\",\n        },\n        status=403,\n    )",
+        "detail": "backend.api_common.csrf",
+        "documentation": {}
+    },
+    {
+        "label": "exception_handler",
+        "kind": 2,
+        "importPath": "backend.api_common.exceptions",
+        "description": "backend.api_common.exceptions",
+        "peekOfCode": "def exception_handler(exc, context):\n    response = drf_exception_handler(exc, context)\n    if response is None:\n        if isinstance(exc, Http404):\n            return _error_response(status.HTTP_404_NOT_FOUND, \"NOT_FOUND\")\n        return None\n    code = _error_code(exc, response.status_code)\n    if code == \"UNAUTHENTICATED\":\n        response.status_code = status.HTTP_401_UNAUTHORIZED\n    payload = {",
+        "detail": "backend.api_common.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "server_error_response",
+        "kind": 2,
+        "importPath": "backend.api_common.exceptions",
+        "description": "backend.api_common.exceptions",
+        "peekOfCode": "def server_error_response():\n    return _error_response(status.HTTP_500_INTERNAL_SERVER_ERROR, \"INTERNAL_SERVER_ERROR\")\ndef _error_response(http_status, code):\n    return Response(\n        {\n            \"code\": code,\n            \"message\": ERROR_MESSAGES[code],\n        },\n        status=http_status,\n    )",
+        "detail": "backend.api_common.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "ERROR_MESSAGES",
+        "kind": 5,
+        "importPath": "backend.api_common.exceptions",
+        "description": "backend.api_common.exceptions",
+        "peekOfCode": "ERROR_MESSAGES = {\n    \"VALIDATION_ERROR\": \"入力内容を確認してください\",\n    \"UNAUTHENTICATED\": \"ログインしてください\",\n    \"FORBIDDEN\": \"権限がありません\",\n    \"NOT_FOUND\": \"対象が見つかりません\",\n    \"METHOD_NOT_ALLOWED\": \"許可されていない操作です\",\n    \"INVALID_CREDENTIALS\": \"メールアドレスまたはパスワードが違います\",\n    \"RATE_LIMITED\": \"時間をおいて再度お試しください\",\n    \"INTERNAL_SERVER_ERROR\": \"時間をおいて再度お試しください\",\n}",
+        "detail": "backend.api_common.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "ApiAccessLogMiddleware",
+        "kind": 6,
+        "importPath": "backend.api_common.middleware",
+        "description": "backend.api_common.middleware",
+        "peekOfCode": "class ApiAccessLogMiddleware:\n    def __init__(self, get_response):\n        self.get_response = get_response\n    def __call__(self, request):\n        start = time.monotonic()\n        response = self.get_response(request)\n        if request.path.startswith(\"/api/\"):\n            duration_ms = int((time.monotonic() - start) * 1000)\n            access_logger.info(\n                \"method=%s path=%s status=%s duration_ms=%s\",",
+        "detail": "backend.api_common.middleware",
+        "documentation": {}
+    },
+    {
+        "label": "ApiExceptionMiddleware",
+        "kind": 6,
+        "importPath": "backend.api_common.middleware",
+        "description": "backend.api_common.middleware",
+        "peekOfCode": "class ApiExceptionMiddleware:\n    def __init__(self, get_response):\n        self.get_response = get_response\n    def __call__(self, request):\n        return self.get_response(request)\n    def process_exception(self, request, exception):\n        if not request.path.startswith(\"/api/\"):\n            return None\n        application_logger.exception(\n            \"Unhandled API exception method=%s path=%s\",",
+        "detail": "backend.api_common.middleware",
+        "documentation": {}
+    },
+    {
+        "label": "access_logger",
+        "kind": 5,
+        "importPath": "backend.api_common.middleware",
+        "description": "backend.api_common.middleware",
+        "peekOfCode": "access_logger = logging.getLogger(\"api.access\")\napplication_logger = logging.getLogger(\"api.application\")\nclass ApiAccessLogMiddleware:\n    def __init__(self, get_response):\n        self.get_response = get_response\n    def __call__(self, request):\n        start = time.monotonic()\n        response = self.get_response(request)\n        if request.path.startswith(\"/api/\"):\n            duration_ms = int((time.monotonic() - start) * 1000)",
+        "detail": "backend.api_common.middleware",
+        "documentation": {}
+    },
+    {
+        "label": "application_logger",
+        "kind": 5,
+        "importPath": "backend.api_common.middleware",
+        "description": "backend.api_common.middleware",
+        "peekOfCode": "application_logger = logging.getLogger(\"api.application\")\nclass ApiAccessLogMiddleware:\n    def __init__(self, get_response):\n        self.get_response = get_response\n    def __call__(self, request):\n        start = time.monotonic()\n        response = self.get_response(request)\n        if request.path.startswith(\"/api/\"):\n            duration_ms = int((time.monotonic() - start) * 1000)\n            access_logger.info(",
+        "detail": "backend.api_common.middleware",
+        "documentation": {}
+    },
+    {
+        "label": "ExampleSerializer",
+        "kind": 6,
+        "importPath": "backend.api_common.tests",
+        "description": "backend.api_common.tests",
+        "peekOfCode": "class ExampleSerializer(serializers.Serializer):\n    email = serializers.EmailField(error_messages={\"invalid\": \"メールアドレスを正しく入力してください\"})\n@api_view([\"GET\"])\n@permission_classes([IsAuthenticated])\ndef authenticated_view(request):\n    return Response({\"ok\": True})\n@api_view([\"GET\"])\n@permission_classes([AllowAny])\ndef forbidden_view(request):\n    raise PermissionDenied()",
+        "detail": "backend.api_common.tests",
+        "documentation": {}
+    },
+    {
+        "label": "ApiErrorResponseTests",
+        "kind": 6,
+        "importPath": "backend.api_common.tests",
+        "description": "backend.api_common.tests",
+        "peekOfCode": "class ApiErrorResponseTests(TestCase):\n    def test_unauthenticated_response_uses_common_error_shape(self):\n        response = self.client.get(\"/api/test/authenticated/\")\n        self.assertEqual(response.status_code, 401)\n        self.assertEqual(\n            response.json(),\n            {\n                \"code\": \"UNAUTHENTICATED\",\n                \"message\": \"ログインしてください\",\n            },",
+        "detail": "backend.api_common.tests",
+        "documentation": {}
+    },
+    {
+        "label": "ApiServerErrorTests",
+        "kind": 6,
+        "importPath": "backend.api_common.tests",
+        "description": "backend.api_common.tests",
+        "peekOfCode": "class ApiServerErrorTests(TestCase):\n    def test_server_error_does_not_leak_internal_details(self):\n        response = self.client.get(\"/api/test/exploding/\")\n        body = response.content.decode(\"utf-8\")\n        self.assertEqual(response.status_code, 500)\n        self.assertEqual(\n            response.json(),\n            {\n                \"code\": \"INTERNAL_SERVER_ERROR\",\n                \"message\": \"時間をおいて再度お試しください\",",
+        "detail": "backend.api_common.tests",
+        "documentation": {}
+    },
+    {
+        "label": "ApiSecuritySettingTests",
+        "kind": 6,
+        "importPath": "backend.api_common.tests",
+        "description": "backend.api_common.tests",
+        "peekOfCode": "class ApiSecuritySettingTests(SimpleTestCase):\n    def test_cors_is_limited_to_frontend_origin(self):\n        self.assertEqual(settings.CORS_ALLOWED_ORIGINS, [\"http://localhost:3000\"])\n        self.assertTrue(settings.CORS_ALLOW_CREDENTIALS)\n    def test_session_cookie_settings(self):\n        self.assertTrue(settings.SESSION_COOKIE_HTTPONLY)\n        self.assertEqual(settings.SESSION_COOKIE_SAMESITE, \"Lax\")\n        self.assertEqual(settings.SESSION_COOKIE_AGE, 60 * 60 * 8)\n@override_settings(ROOT_URLCONF=__name__)\nclass CsrfFailureTests(SimpleTestCase):",
+        "detail": "backend.api_common.tests",
+        "documentation": {}
+    },
+    {
+        "label": "CsrfFailureTests",
+        "kind": 6,
+        "importPath": "backend.api_common.tests",
+        "description": "backend.api_common.tests",
+        "peekOfCode": "class CsrfFailureTests(SimpleTestCase):\n    def test_csrf_failure_response_uses_common_error_shape(self):\n        client = Client(enforce_csrf_checks=True)\n        response = client.post(\"/api/test/csrf/\", {}, content_type=\"application/json\")\n        self.assertEqual(response.status_code, 403)\n        self.assertEqual(\n            response.json(),\n            {\n                \"code\": \"CSRF_FAILED\",\n                \"message\": \"再読み込みして再度お試しください\",",
+        "detail": "backend.api_common.tests",
+        "documentation": {}
+    },
+    {
+        "label": "authenticated_view",
+        "kind": 2,
+        "importPath": "backend.api_common.tests",
+        "description": "backend.api_common.tests",
+        "peekOfCode": "def authenticated_view(request):\n    return Response({\"ok\": True})\n@api_view([\"GET\"])\n@permission_classes([AllowAny])\ndef forbidden_view(request):\n    raise PermissionDenied()\n@api_view([\"POST\"])\n@permission_classes([AllowAny])\ndef validation_view(request):\n    serializer = ExampleSerializer(data=request.data)",
+        "detail": "backend.api_common.tests",
+        "documentation": {}
+    },
+    {
+        "label": "forbidden_view",
+        "kind": 2,
+        "importPath": "backend.api_common.tests",
+        "description": "backend.api_common.tests",
+        "peekOfCode": "def forbidden_view(request):\n    raise PermissionDenied()\n@api_view([\"POST\"])\n@permission_classes([AllowAny])\ndef validation_view(request):\n    serializer = ExampleSerializer(data=request.data)\n    serializer.is_valid(raise_exception=True)\n    return Response(serializer.validated_data)\n@api_view([\"GET\"])\n@permission_classes([AllowAny])",
+        "detail": "backend.api_common.tests",
+        "documentation": {}
+    },
+    {
+        "label": "validation_view",
+        "kind": 2,
+        "importPath": "backend.api_common.tests",
+        "description": "backend.api_common.tests",
+        "peekOfCode": "def validation_view(request):\n    serializer = ExampleSerializer(data=request.data)\n    serializer.is_valid(raise_exception=True)\n    return Response(serializer.validated_data)\n@api_view([\"GET\"])\n@permission_classes([AllowAny])\ndef exploding_view(request):\n    raise RuntimeError(\"database path /private/path should not leak\")\n@api_view([\"GET\"])\n@permission_classes([AllowAny])",
+        "detail": "backend.api_common.tests",
+        "documentation": {}
+    },
+    {
+        "label": "exploding_view",
+        "kind": 2,
+        "importPath": "backend.api_common.tests",
+        "description": "backend.api_common.tests",
+        "peekOfCode": "def exploding_view(request):\n    raise RuntimeError(\"database path /private/path should not leak\")\n@api_view([\"GET\"])\n@permission_classes([AllowAny])\ndef method_view(request):\n    return Response({\"ok\": True})\n@csrf_protect\ndef csrf_protected_view(request):\n    return JsonResponse({\"ok\": True})\nurlpatterns = [",
+        "detail": "backend.api_common.tests",
+        "documentation": {}
+    },
+    {
+        "label": "method_view",
+        "kind": 2,
+        "importPath": "backend.api_common.tests",
+        "description": "backend.api_common.tests",
+        "peekOfCode": "def method_view(request):\n    return Response({\"ok\": True})\n@csrf_protect\ndef csrf_protected_view(request):\n    return JsonResponse({\"ok\": True})\nurlpatterns = [\n    path(\"api/test/authenticated/\", authenticated_view),\n    path(\"api/test/forbidden/\", forbidden_view),\n    path(\"api/test/validation/\", validation_view),\n    path(\"api/test/exploding/\", exploding_view),",
+        "detail": "backend.api_common.tests",
+        "documentation": {}
+    },
+    {
+        "label": "csrf_protected_view",
+        "kind": 2,
+        "importPath": "backend.api_common.tests",
+        "description": "backend.api_common.tests",
+        "peekOfCode": "def csrf_protected_view(request):\n    return JsonResponse({\"ok\": True})\nurlpatterns = [\n    path(\"api/test/authenticated/\", authenticated_view),\n    path(\"api/test/forbidden/\", forbidden_view),\n    path(\"api/test/validation/\", validation_view),\n    path(\"api/test/exploding/\", exploding_view),\n    path(\"api/test/method/\", method_view),\n    path(\"api/test/csrf/\", csrf_protected_view),\n]",
+        "detail": "backend.api_common.tests",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "backend.api_common.tests",
+        "description": "backend.api_common.tests",
+        "peekOfCode": "urlpatterns = [\n    path(\"api/test/authenticated/\", authenticated_view),\n    path(\"api/test/forbidden/\", forbidden_view),\n    path(\"api/test/validation/\", validation_view),\n    path(\"api/test/exploding/\", exploding_view),\n    path(\"api/test/method/\", method_view),\n    path(\"api/test/csrf/\", csrf_protected_view),\n]\n@override_settings(ROOT_URLCONF=__name__)\nclass ApiErrorResponseTests(TestCase):",
+        "detail": "backend.api_common.tests",
+        "documentation": {}
+    },
+    {
+        "label": "BASE_DIR",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "BASE_DIR = Path(__file__).resolve().parent.parent\nSECRET_KEY = os.environ.get(\"DJANGO_SECRET_KEY\", \"local-secret\")\nDEBUG = os.environ.get(\"DJANGO_DEBUG\", \"false\").lower() == \"true\"\nALLOWED_HOSTS = [\n    host.strip()\n    for host in os.environ.get(\"ALLOWED_HOSTS\", \"localhost,127.0.0.1\").split(\",\")\n    if host.strip()\n]\nINSTALLED_APPS = [\n    \"accounts\",",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "SECRET_KEY",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "SECRET_KEY = os.environ.get(\"DJANGO_SECRET_KEY\", \"local-secret\")\nDEBUG = os.environ.get(\"DJANGO_DEBUG\", \"false\").lower() == \"true\"\nALLOWED_HOSTS = [\n    host.strip()\n    for host in os.environ.get(\"ALLOWED_HOSTS\", \"localhost,127.0.0.1\").split(\",\")\n    if host.strip()\n]\nINSTALLED_APPS = [\n    \"accounts\",\n    \"django.contrib.auth\",",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DEBUG",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "DEBUG = os.environ.get(\"DJANGO_DEBUG\", \"false\").lower() == \"true\"\nALLOWED_HOSTS = [\n    host.strip()\n    for host in os.environ.get(\"ALLOWED_HOSTS\", \"localhost,127.0.0.1\").split(\",\")\n    if host.strip()\n]\nINSTALLED_APPS = [\n    \"accounts\",\n    \"django.contrib.auth\",\n    \"django.contrib.contenttypes\",",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "ALLOWED_HOSTS",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "ALLOWED_HOSTS = [\n    host.strip()\n    for host in os.environ.get(\"ALLOWED_HOSTS\", \"localhost,127.0.0.1\").split(\",\")\n    if host.strip()\n]\nINSTALLED_APPS = [\n    \"accounts\",\n    \"django.contrib.auth\",\n    \"django.contrib.contenttypes\",\n    \"django.contrib.sessions\",",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "INSTALLED_APPS",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "INSTALLED_APPS = [\n    \"accounts\",\n    \"django.contrib.auth\",\n    \"django.contrib.contenttypes\",\n    \"django.contrib.sessions\",\n    \"django.contrib.messages\",\n    \"api_common\",\n    \"corsheaders\",\n    \"rest_framework\",\n    \"health\",",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "MIDDLEWARE",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "MIDDLEWARE = [\n    \"corsheaders.middleware.CorsMiddleware\",\n    \"django.middleware.security.SecurityMiddleware\",\n    \"django.contrib.sessions.middleware.SessionMiddleware\",\n    \"django.middleware.common.CommonMiddleware\",\n    \"django.middleware.csrf.CsrfViewMiddleware\",\n    \"django.contrib.auth.middleware.AuthenticationMiddleware\",\n    \"django.contrib.messages.middleware.MessageMiddleware\",\n    \"api_common.middleware.ApiAccessLogMiddleware\",\n    \"api_common.middleware.ApiExceptionMiddleware\",",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "ROOT_URLCONF",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "ROOT_URLCONF = \"config.urls\"\nTEMPLATES = [\n    {\n        \"BACKEND\": \"django.template.backends.django.DjangoTemplates\",\n        \"DIRS\": [],\n        \"APP_DIRS\": True,\n        \"OPTIONS\": {\n            \"context_processors\": [\n                \"django.template.context_processors.request\",\n                \"django.contrib.auth.context_processors.auth\",",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "TEMPLATES",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "TEMPLATES = [\n    {\n        \"BACKEND\": \"django.template.backends.django.DjangoTemplates\",\n        \"DIRS\": [],\n        \"APP_DIRS\": True,\n        \"OPTIONS\": {\n            \"context_processors\": [\n                \"django.template.context_processors.request\",\n                \"django.contrib.auth.context_processors.auth\",\n                \"django.contrib.messages.context_processors.messages\",",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "WSGI_APPLICATION",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "WSGI_APPLICATION = \"config.wsgi.application\"\nDATABASES = {\n    \"default\": dj_database_url.config(\n        default=os.environ.get(\"DATABASE_URL\", f\"sqlite:///{BASE_DIR / 'db.sqlite3'}\"),\n        conn_max_age=60,\n    )\n}\nLANGUAGE_CODE = \"ja\"\nTIME_ZONE = \"Asia/Tokyo\"\nUSE_I18N = True",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DATABASES",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "DATABASES = {\n    \"default\": dj_database_url.config(\n        default=os.environ.get(\"DATABASE_URL\", f\"sqlite:///{BASE_DIR / 'db.sqlite3'}\"),\n        conn_max_age=60,\n    )\n}\nLANGUAGE_CODE = \"ja\"\nTIME_ZONE = \"Asia/Tokyo\"\nUSE_I18N = True\nUSE_TZ = True",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LANGUAGE_CODE",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "LANGUAGE_CODE = \"ja\"\nTIME_ZONE = \"Asia/Tokyo\"\nUSE_I18N = True\nUSE_TZ = True\nDEFAULT_AUTO_FIELD = \"django.db.models.BigAutoField\"\nAUTH_USER_MODEL = \"accounts.User\"\nCSRF_TRUSTED_ORIGINS = [\n    origin.strip()\n    for origin in os.environ.get(\"CSRF_TRUSTED_ORIGINS\", \"http://localhost:3000\").split(\",\")\n    if origin.strip()",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "TIME_ZONE",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "TIME_ZONE = \"Asia/Tokyo\"\nUSE_I18N = True\nUSE_TZ = True\nDEFAULT_AUTO_FIELD = \"django.db.models.BigAutoField\"\nAUTH_USER_MODEL = \"accounts.User\"\nCSRF_TRUSTED_ORIGINS = [\n    origin.strip()\n    for origin in os.environ.get(\"CSRF_TRUSTED_ORIGINS\", \"http://localhost:3000\").split(\",\")\n    if origin.strip()\n]",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "USE_I18N",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "USE_I18N = True\nUSE_TZ = True\nDEFAULT_AUTO_FIELD = \"django.db.models.BigAutoField\"\nAUTH_USER_MODEL = \"accounts.User\"\nCSRF_TRUSTED_ORIGINS = [\n    origin.strip()\n    for origin in os.environ.get(\"CSRF_TRUSTED_ORIGINS\", \"http://localhost:3000\").split(\",\")\n    if origin.strip()\n]\nCORS_ALLOWED_ORIGINS = [",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "USE_TZ",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "USE_TZ = True\nDEFAULT_AUTO_FIELD = \"django.db.models.BigAutoField\"\nAUTH_USER_MODEL = \"accounts.User\"\nCSRF_TRUSTED_ORIGINS = [\n    origin.strip()\n    for origin in os.environ.get(\"CSRF_TRUSTED_ORIGINS\", \"http://localhost:3000\").split(\",\")\n    if origin.strip()\n]\nCORS_ALLOWED_ORIGINS = [\n    origin.strip()",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_AUTO_FIELD",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "DEFAULT_AUTO_FIELD = \"django.db.models.BigAutoField\"\nAUTH_USER_MODEL = \"accounts.User\"\nCSRF_TRUSTED_ORIGINS = [\n    origin.strip()\n    for origin in os.environ.get(\"CSRF_TRUSTED_ORIGINS\", \"http://localhost:3000\").split(\",\")\n    if origin.strip()\n]\nCORS_ALLOWED_ORIGINS = [\n    origin.strip()\n    for origin in os.environ.get(",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "AUTH_USER_MODEL",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "AUTH_USER_MODEL = \"accounts.User\"\nCSRF_TRUSTED_ORIGINS = [\n    origin.strip()\n    for origin in os.environ.get(\"CSRF_TRUSTED_ORIGINS\", \"http://localhost:3000\").split(\",\")\n    if origin.strip()\n]\nCORS_ALLOWED_ORIGINS = [\n    origin.strip()\n    for origin in os.environ.get(\n        \"CORS_ALLOWED_ORIGINS\",",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "CSRF_TRUSTED_ORIGINS",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "CSRF_TRUSTED_ORIGINS = [\n    origin.strip()\n    for origin in os.environ.get(\"CSRF_TRUSTED_ORIGINS\", \"http://localhost:3000\").split(\",\")\n    if origin.strip()\n]\nCORS_ALLOWED_ORIGINS = [\n    origin.strip()\n    for origin in os.environ.get(\n        \"CORS_ALLOWED_ORIGINS\",\n        \",\".join(CSRF_TRUSTED_ORIGINS),",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "CORS_ALLOWED_ORIGINS",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "CORS_ALLOWED_ORIGINS = [\n    origin.strip()\n    for origin in os.environ.get(\n        \"CORS_ALLOWED_ORIGINS\",\n        \",\".join(CSRF_TRUSTED_ORIGINS),\n    ).split(\",\")\n    if origin.strip()\n]\nCORS_ALLOW_CREDENTIALS = True\nSESSION_COOKIE_HTTPONLY = True",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "CORS_ALLOW_CREDENTIALS",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "CORS_ALLOW_CREDENTIALS = True\nSESSION_COOKIE_HTTPONLY = True\nSESSION_COOKIE_SAMESITE = \"Lax\"\nSESSION_COOKIE_SECURE = os.environ.get(\"SESSION_COOKIE_SECURE\", \"false\").lower() == \"true\"\nSESSION_COOKIE_AGE = int(os.environ.get(\"SESSION_COOKIE_AGE\", str(60 * 60 * 8)))\nCSRF_COOKIE_SAMESITE = \"Lax\"\nCSRF_COOKIE_SECURE = os.environ.get(\"CSRF_COOKIE_SECURE\", \"false\").lower() == \"true\"\nCSRF_FAILURE_VIEW = \"api_common.csrf.csrf_failure\"\nLOGIN_RATE_LIMIT_ATTEMPTS = int(os.environ.get(\"LOGIN_RATE_LIMIT_ATTEMPTS\", \"5\"))\nLOGIN_RATE_LIMIT_WINDOW_SECONDS = int(os.environ.get(\"LOGIN_RATE_LIMIT_WINDOW_SECONDS\", \"300\"))",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "SESSION_COOKIE_HTTPONLY",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "SESSION_COOKIE_HTTPONLY = True\nSESSION_COOKIE_SAMESITE = \"Lax\"\nSESSION_COOKIE_SECURE = os.environ.get(\"SESSION_COOKIE_SECURE\", \"false\").lower() == \"true\"\nSESSION_COOKIE_AGE = int(os.environ.get(\"SESSION_COOKIE_AGE\", str(60 * 60 * 8)))\nCSRF_COOKIE_SAMESITE = \"Lax\"\nCSRF_COOKIE_SECURE = os.environ.get(\"CSRF_COOKIE_SECURE\", \"false\").lower() == \"true\"\nCSRF_FAILURE_VIEW = \"api_common.csrf.csrf_failure\"\nLOGIN_RATE_LIMIT_ATTEMPTS = int(os.environ.get(\"LOGIN_RATE_LIMIT_ATTEMPTS\", \"5\"))\nLOGIN_RATE_LIMIT_WINDOW_SECONDS = int(os.environ.get(\"LOGIN_RATE_LIMIT_WINDOW_SECONDS\", \"300\"))\nREST_FRAMEWORK = {",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "SESSION_COOKIE_SAMESITE",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "SESSION_COOKIE_SAMESITE = \"Lax\"\nSESSION_COOKIE_SECURE = os.environ.get(\"SESSION_COOKIE_SECURE\", \"false\").lower() == \"true\"\nSESSION_COOKIE_AGE = int(os.environ.get(\"SESSION_COOKIE_AGE\", str(60 * 60 * 8)))\nCSRF_COOKIE_SAMESITE = \"Lax\"\nCSRF_COOKIE_SECURE = os.environ.get(\"CSRF_COOKIE_SECURE\", \"false\").lower() == \"true\"\nCSRF_FAILURE_VIEW = \"api_common.csrf.csrf_failure\"\nLOGIN_RATE_LIMIT_ATTEMPTS = int(os.environ.get(\"LOGIN_RATE_LIMIT_ATTEMPTS\", \"5\"))\nLOGIN_RATE_LIMIT_WINDOW_SECONDS = int(os.environ.get(\"LOGIN_RATE_LIMIT_WINDOW_SECONDS\", \"300\"))\nREST_FRAMEWORK = {\n    \"DEFAULT_AUTHENTICATION_CLASSES\": [",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "SESSION_COOKIE_SECURE",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "SESSION_COOKIE_SECURE = os.environ.get(\"SESSION_COOKIE_SECURE\", \"false\").lower() == \"true\"\nSESSION_COOKIE_AGE = int(os.environ.get(\"SESSION_COOKIE_AGE\", str(60 * 60 * 8)))\nCSRF_COOKIE_SAMESITE = \"Lax\"\nCSRF_COOKIE_SECURE = os.environ.get(\"CSRF_COOKIE_SECURE\", \"false\").lower() == \"true\"\nCSRF_FAILURE_VIEW = \"api_common.csrf.csrf_failure\"\nLOGIN_RATE_LIMIT_ATTEMPTS = int(os.environ.get(\"LOGIN_RATE_LIMIT_ATTEMPTS\", \"5\"))\nLOGIN_RATE_LIMIT_WINDOW_SECONDS = int(os.environ.get(\"LOGIN_RATE_LIMIT_WINDOW_SECONDS\", \"300\"))\nREST_FRAMEWORK = {\n    \"DEFAULT_AUTHENTICATION_CLASSES\": [\n        \"rest_framework.authentication.SessionAuthentication\",",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "SESSION_COOKIE_AGE",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "SESSION_COOKIE_AGE = int(os.environ.get(\"SESSION_COOKIE_AGE\", str(60 * 60 * 8)))\nCSRF_COOKIE_SAMESITE = \"Lax\"\nCSRF_COOKIE_SECURE = os.environ.get(\"CSRF_COOKIE_SECURE\", \"false\").lower() == \"true\"\nCSRF_FAILURE_VIEW = \"api_common.csrf.csrf_failure\"\nLOGIN_RATE_LIMIT_ATTEMPTS = int(os.environ.get(\"LOGIN_RATE_LIMIT_ATTEMPTS\", \"5\"))\nLOGIN_RATE_LIMIT_WINDOW_SECONDS = int(os.environ.get(\"LOGIN_RATE_LIMIT_WINDOW_SECONDS\", \"300\"))\nREST_FRAMEWORK = {\n    \"DEFAULT_AUTHENTICATION_CLASSES\": [\n        \"rest_framework.authentication.SessionAuthentication\",\n    ],",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "CSRF_COOKIE_SAMESITE",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "CSRF_COOKIE_SAMESITE = \"Lax\"\nCSRF_COOKIE_SECURE = os.environ.get(\"CSRF_COOKIE_SECURE\", \"false\").lower() == \"true\"\nCSRF_FAILURE_VIEW = \"api_common.csrf.csrf_failure\"\nLOGIN_RATE_LIMIT_ATTEMPTS = int(os.environ.get(\"LOGIN_RATE_LIMIT_ATTEMPTS\", \"5\"))\nLOGIN_RATE_LIMIT_WINDOW_SECONDS = int(os.environ.get(\"LOGIN_RATE_LIMIT_WINDOW_SECONDS\", \"300\"))\nREST_FRAMEWORK = {\n    \"DEFAULT_AUTHENTICATION_CLASSES\": [\n        \"rest_framework.authentication.SessionAuthentication\",\n    ],\n    \"DEFAULT_PERMISSION_CLASSES\": [",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "CSRF_COOKIE_SECURE",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "CSRF_COOKIE_SECURE = os.environ.get(\"CSRF_COOKIE_SECURE\", \"false\").lower() == \"true\"\nCSRF_FAILURE_VIEW = \"api_common.csrf.csrf_failure\"\nLOGIN_RATE_LIMIT_ATTEMPTS = int(os.environ.get(\"LOGIN_RATE_LIMIT_ATTEMPTS\", \"5\"))\nLOGIN_RATE_LIMIT_WINDOW_SECONDS = int(os.environ.get(\"LOGIN_RATE_LIMIT_WINDOW_SECONDS\", \"300\"))\nREST_FRAMEWORK = {\n    \"DEFAULT_AUTHENTICATION_CLASSES\": [\n        \"rest_framework.authentication.SessionAuthentication\",\n    ],\n    \"DEFAULT_PERMISSION_CLASSES\": [\n        \"rest_framework.permissions.IsAuthenticated\",",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "CSRF_FAILURE_VIEW",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "CSRF_FAILURE_VIEW = \"api_common.csrf.csrf_failure\"\nLOGIN_RATE_LIMIT_ATTEMPTS = int(os.environ.get(\"LOGIN_RATE_LIMIT_ATTEMPTS\", \"5\"))\nLOGIN_RATE_LIMIT_WINDOW_SECONDS = int(os.environ.get(\"LOGIN_RATE_LIMIT_WINDOW_SECONDS\", \"300\"))\nREST_FRAMEWORK = {\n    \"DEFAULT_AUTHENTICATION_CLASSES\": [\n        \"rest_framework.authentication.SessionAuthentication\",\n    ],\n    \"DEFAULT_PERMISSION_CLASSES\": [\n        \"rest_framework.permissions.IsAuthenticated\",\n    ],",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LOGIN_RATE_LIMIT_ATTEMPTS",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "LOGIN_RATE_LIMIT_ATTEMPTS = int(os.environ.get(\"LOGIN_RATE_LIMIT_ATTEMPTS\", \"5\"))\nLOGIN_RATE_LIMIT_WINDOW_SECONDS = int(os.environ.get(\"LOGIN_RATE_LIMIT_WINDOW_SECONDS\", \"300\"))\nREST_FRAMEWORK = {\n    \"DEFAULT_AUTHENTICATION_CLASSES\": [\n        \"rest_framework.authentication.SessionAuthentication\",\n    ],\n    \"DEFAULT_PERMISSION_CLASSES\": [\n        \"rest_framework.permissions.IsAuthenticated\",\n    ],\n    \"EXCEPTION_HANDLER\": \"api_common.exceptions.exception_handler\",",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LOGIN_RATE_LIMIT_WINDOW_SECONDS",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "LOGIN_RATE_LIMIT_WINDOW_SECONDS = int(os.environ.get(\"LOGIN_RATE_LIMIT_WINDOW_SECONDS\", \"300\"))\nREST_FRAMEWORK = {\n    \"DEFAULT_AUTHENTICATION_CLASSES\": [\n        \"rest_framework.authentication.SessionAuthentication\",\n    ],\n    \"DEFAULT_PERMISSION_CLASSES\": [\n        \"rest_framework.permissions.IsAuthenticated\",\n    ],\n    \"EXCEPTION_HANDLER\": \"api_common.exceptions.exception_handler\",\n}",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "REST_FRAMEWORK",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "REST_FRAMEWORK = {\n    \"DEFAULT_AUTHENTICATION_CLASSES\": [\n        \"rest_framework.authentication.SessionAuthentication\",\n    ],\n    \"DEFAULT_PERMISSION_CLASSES\": [\n        \"rest_framework.permissions.IsAuthenticated\",\n    ],\n    \"EXCEPTION_HANDLER\": \"api_common.exceptions.exception_handler\",\n}\nLOGGING = {",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "LOGGING",
+        "kind": 5,
+        "importPath": "backend.config.settings",
+        "description": "backend.config.settings",
+        "peekOfCode": "LOGGING = {\n    \"version\": 1,\n    \"disable_existing_loggers\": False,\n    \"formatters\": {\n        \"simple\": {\n            \"format\": \"%(levelname)s %(name)s %(message)s\",\n        },\n    },\n    \"handlers\": {\n        \"console\": {",
+        "detail": "backend.config.settings",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "backend.config.urls",
+        "description": "backend.config.urls",
+        "peekOfCode": "urlpatterns = [\n    path(\"api/auth/\", include(\"accounts.urls\")),\n    path(\"api/health/\", include(\"health.urls\")),\n]",
+        "detail": "backend.config.urls",
+        "documentation": {}
+    },
+    {
+        "label": "application",
+        "kind": 5,
+        "importPath": "backend.config.wsgi",
+        "description": "backend.config.wsgi",
+        "peekOfCode": "application = get_wsgi_application()",
+        "detail": "backend.config.wsgi",
+        "documentation": {}
+    },
+    {
+        "label": "urlpatterns",
+        "kind": 5,
+        "importPath": "backend.health.urls",
+        "description": "backend.health.urls",
+        "peekOfCode": "urlpatterns = [\n    path(\"\", health_check, name=\"health-check\"),\n]",
+        "detail": "backend.health.urls",
+        "documentation": {}
+    },
+    {
+        "label": "health_check",
+        "kind": 2,
+        "importPath": "backend.health.views",
+        "description": "backend.health.views",
+        "peekOfCode": "def health_check(request):\n    with connection.cursor() as cursor:\n        cursor.execute(\"SELECT 1\")\n    return Response({\"status\": \"ok\"})",
+        "detail": "backend.health.views",
+        "documentation": {}
+    },
+    {
+        "label": "Migration",
+        "kind": 6,
+        "importPath": "backend.tasks.migrations.0001_initial",
+        "description": "backend.tasks.migrations.0001_initial",
+        "peekOfCode": "class Migration(migrations.Migration):\n    initial = True\n    dependencies = [\n        migrations.swappable_dependency(settings.AUTH_USER_MODEL),\n    ]\n    operations = [\n        migrations.CreateModel(\n            name=\"Task\",\n            fields=[\n                (\"id\", models.CharField(default=tasks.models.generate_task_id, editable=False, max_length=40, primary_key=True, serialize=False)),",
+        "detail": "backend.tasks.migrations.0001_initial",
+        "documentation": {}
+    },
+    {
+        "label": "TasksConfig",
+        "kind": 6,
+        "importPath": "backend.tasks.apps",
+        "description": "backend.tasks.apps",
+        "peekOfCode": "class TasksConfig(AppConfig):\n    default_auto_field = \"django.db.models.BigAutoField\"\n    name = \"tasks\"",
+        "detail": "backend.tasks.apps",
+        "documentation": {}
+    },
+    {
+        "label": "Task",
+        "kind": 6,
+        "importPath": "backend.tasks.models",
+        "description": "backend.tasks.models",
+        "peekOfCode": "class Task(models.Model):\n    class Status(models.TextChoices):\n        TODO = \"todo\", \"todo\"\n        DOING = \"doing\", \"doing\"\n        DONE = \"done\", \"done\"\n    id = models.CharField(primary_key=True, max_length=40, default=generate_task_id, editable=False)\n    owner_user = models.ForeignKey(\n        settings.AUTH_USER_MODEL,\n        on_delete=models.CASCADE,\n        db_column=\"owner_user_id\",",
+        "detail": "backend.tasks.models",
+        "documentation": {}
+    },
+    {
+        "label": "generate_task_id",
+        "kind": 2,
+        "importPath": "backend.tasks.models",
+        "description": "backend.tasks.models",
+        "peekOfCode": "def generate_task_id():\n    return f\"tsk_{uuid.uuid4().hex}\"\nclass Task(models.Model):\n    class Status(models.TextChoices):\n        TODO = \"todo\", \"todo\"\n        DOING = \"doing\", \"doing\"\n        DONE = \"done\", \"done\"\n    id = models.CharField(primary_key=True, max_length=40, default=generate_task_id, editable=False)\n    owner_user = models.ForeignKey(\n        settings.AUTH_USER_MODEL,",
+        "detail": "backend.tasks.models",
+        "documentation": {}
+    },
+    {
+        "label": "TaskModelTests",
+        "kind": 6,
+        "importPath": "backend.tasks.tests",
+        "description": "backend.tasks.tests",
+        "peekOfCode": "class TaskModelTests(TestCase):\n    def setUp(self):\n        self.user = get_user_model().objects.create_user(\n            email=\"owner@example.com\",\n            password=\"password123\",\n            display_name=\"Owner\",\n        )\n    def test_create_task_with_required_fields(self):\n        task = Task.objects.create(\n            owner_user=self.user,",
+        "detail": "backend.tasks.tests",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "backend.manage",
+        "description": "backend.manage",
+        "peekOfCode": "def main():\n    os.environ.setdefault(\"DJANGO_SETTINGS_MODULE\", \"config.settings\")\n    from django.core.management import execute_from_command_line\n    execute_from_command_line(sys.argv)\nif __name__ == \"__main__\":\n    main()",
+        "detail": "backend.manage",
+        "documentation": {}
+    }
+]
